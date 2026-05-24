@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-lightBg: #F2F2F2;
+  --color-darkBg: #6F95FF;
+  --color-lightContainer: #FFFFFF; 
+  --color-selectionColor: #413B6B;
+  --color-darkConBg: #181427;
+  --color-darkCard: #241B36;
+  --color-darkContainer: #1C0B2B;
+}
+
+
